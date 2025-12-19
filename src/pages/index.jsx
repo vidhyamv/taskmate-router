@@ -1,0 +1,5 @@
+export { default as Home } from "./Home/Home"
+export { default as Tasks } from "./Tasks/Tasks"
+export { default as TaskDetail } from "./TaskDetail/TaskDetail"
+export { default as About } from "./About/About"
+export { default as PageNotFound } from "./PageNotFound/PageNotFound"

@@ -1,0 +1,37 @@
+.task {
+  border: 1px solid gray;
+  padding: 10px;
+  border-radius: 5px;
+  border-left: 5px solid blue;
+  display: flex;
+  justify-content: space-between;
+}
+.task-title {
+  font-size: 20px;
+  line-height: 26px;
+  color: unset;
+}
+.task-date {
+  color: gray;
+}
+.task-edit {
+  margin-right: 10px;
+}
+.task:hover {
+  background-color: #e9ecef;
+}
+.operations a {
+  cursor: pointer;
+}
+.task-details {
+  display: flex;
+  gap: 15px;
+}
+.task-link {
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  color: unset;
+  cursor: pointer;
+}

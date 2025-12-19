@@ -1,0 +1,11 @@
+.task {
+  background-color: white;
+}
+.task-list {
+  border: 0;
+  padding: 0;
+}
+.task-count {
+  align-items: center;
+  display: flex;
+}
